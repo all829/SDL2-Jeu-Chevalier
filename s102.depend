@@ -1,0 +1,502 @@
+# depslib dependency file v1.0
+1764944710 source:z:\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1764944710 source:z:\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1764950757 source:z:\s102\src\personnage.cpp
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+
+1764950638 source:z:\s102\src\main.cpp
+	<vector>
+	"Moteur.h"
+	"Image.h"
+	"Personnage.h"
+
+1764944712 source:c:\users\husse\onedrive\bureau\s102-s2&3\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1765733784 source:c:\users\husse\onedrive\bureau\s102-s2&3\src\main.cpp
+	<vector>
+	"Moteur.h"
+	"../include/Image.h"
+	"../include/Personnage.h"
+	"../include/Avatar.h"
+	"../include/Ennemi.h"
+
+1764944712 source:c:\users\husse\onedrive\bureau\s102-s2&3\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1765733599 source:c:\users\husse\onedrive\bureau\s102-s2&3\src\personnage.cpp
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+
+1765733952 source:c:\users\husse\onedrive\bureau\s102-s2&3\src\avatar.cpp
+	<iostream>
+	"Image.h"
+	"Avatar.h"
+	"Personnage.h"
+	"../include/Ennemi.h"
+
+1765733923 source:c:\users\husse\onedrive\bureau\s102-s2&3\src\ennemi.cpp
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+
+1764944712 c:\users\husse\onedrive\bureau\s102-s2&3\include\image.h
+	<memory>
+	"Moteur.h"
+
+1764944712 c:\users\husse\onedrive\bureau\s102-s2&3\include\moteur.h
+	<iostream>
+	<SDL.h>
+
+1765731196 c:\users\husse\onedrive\bureau\s102-s2&3\include\personnage.h
+	<iostream>
+	"Image.h"
+	<vector>
+
+1765733436 c:\users\husse\onedrive\bureau\s102-s2&3\include\avatar.h
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+	<vector>
+
+1765733933 c:\users\husse\onedrive\bureau\s102-s2&3\include\ennemi.h
+	<iostream>
+	"Image.h"
+	<vector>
+	"Personnage.h"
+
+1765903146 source:z:\s102-s2&3\src\avatar.cpp
+	<iostream>
+	"Image.h"
+	"Avatar.h"
+	"Personnage.h"
+	"../include/Ennemi.h"
+
+1765784183 z:\s102-s2&3\include\ennemi.h
+	<iostream>
+	"Image.h"
+	<vector>
+	"Personnage.h"
+
+1765784183 z:\s102-s2&3\include\image.h
+	<memory>
+	"Moteur.h"
+
+1765784183 z:\s102-s2&3\include\moteur.h
+	<iostream>
+	<SDL.h>
+
+1765784183 z:\s102-s2&3\include\personnage.h
+	<iostream>
+	"Image.h"
+	<vector>
+
+1765784184 source:z:\s102-s2&3\src\ennemi.cpp
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+
+1765784184 source:z:\s102-s2&3\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1766157860 source:z:\s102-s2&3\src\main.cpp
+	<vector>
+	"Moteur.h"
+	"../include/Image.h"
+	"../include/Personnage.h"
+	"../include/Avatar.h"
+	"../include/Ennemi.h"
+	"../include/Dictionnaire.h"
+	"../include/Tuile.h"
+
+1765784183 z:\s102-s2&3\include\avatar.h
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+	<vector>
+
+1765784184 source:z:\s102-s2&3\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1765784184 source:z:\s102-s2&3\src\personnage.cpp
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+
+1766156969 source:z:\s102-s2&3\src\tuile.cpp
+	<iostream>
+	"Image.h"
+	"Tuile.h"
+
+1766157937 source:z:\s102-s2&3\src\dictionnaire.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+	"Dictionnaire.h"
+	"Tuile.h"
+
+1766156951 z:\s102-s2&3\include\dictionnaire.h
+	<iostream>
+	<vector>
+	<string>
+	"Tuile.h"
+
+1766156960 z:\s102-s2&3\include\tuile.h
+	<iostream>
+	<vector>
+	<string>
+	"Image.h"
+
+1765903146 source:z:\s102-s4&5\src\avatar.cpp
+	<iostream>
+	"Image.h"
+	"Avatar.h"
+	"Personnage.h"
+	"../include/Ennemi.h"
+
+1765784183 z:\s102-s4&5\include\ennemi.h
+	<iostream>
+	"Image.h"
+	<vector>
+	"Personnage.h"
+
+1765784183 z:\s102-s4&5\include\image.h
+	<memory>
+	"Moteur.h"
+
+1765784183 z:\s102-s4&5\include\moteur.h
+	<iostream>
+	<SDL.h>
+
+1765784183 z:\s102-s4&5\include\personnage.h
+	<iostream>
+	"Image.h"
+	<vector>
+
+1765784184 source:z:\s102-s4&5\src\ennemi.cpp
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+
+1765784184 source:z:\s102-s4&5\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1766160248 source:z:\s102-s4&5\src\main.cpp
+	<vector>
+	"Moteur.h"
+	"../include/Image.h"
+	"../include/Personnage.h"
+	"../include/Avatar.h"
+	"../include/Ennemi.h"
+	"../include/Dictionnaire.h"
+	"../include/Tuile.h"
+
+1765784183 z:\s102-s4&5\include\avatar.h
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+	<vector>
+
+1766159058 z:\s102-s4&5\include\dictionnaire.h
+	<iostream>
+	<vector>
+	<string>
+	"Tuile.h"
+
+1766158896 z:\s102-s4&5\include\tuile.h
+	<iostream>
+	<vector>
+	<string>
+	"Image.h"
+
+1765784184 source:z:\s102-s4&5\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1765784184 source:z:\s102-s4&5\src\personnage.cpp
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+
+1766158890 source:z:\s102-s4&5\src\tuile.cpp
+	<iostream>
+	"Image.h"
+	"Tuile.h"
+
+1766160260 source:z:\s102-s4&5\src\dictionnaire.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+	"Dictionnaire.h"
+	"Tuile.h"
+
+1766570863 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\avatar.cpp
+	<iostream>
+	"Image.h"
+	"Avatar.h"
+	"Personnage.h"
+	"../include/Ennemi.h"
+
+1766529738 c:\users\husse\onedrive\bureau\s102-s4&5\include\ennemi.h
+	<iostream>
+	"Image.h"
+	<vector>
+	"Personnage.h"
+	"Niveau.h"
+
+1765784184 c:\users\husse\onedrive\bureau\s102-s4&5\include\image.h
+	<memory>
+	"Moteur.h"
+
+1765784184 c:\users\husse\onedrive\bureau\s102-s4&5\include\moteur.h
+	<iostream>
+	<SDL.h>
+
+1766529719 c:\users\husse\onedrive\bureau\s102-s4&5\include\personnage.h
+	<iostream>
+	"Image.h"
+	<vector>
+	"Niveau.h"
+
+1766486799 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\dictionnaire.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+	"Dictionnaire.h"
+	"Tuile.h"
+
+1766570761 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\ennemi.cpp
+	<random>
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+
+1765784186 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1765784186 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1766529706 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\personnage.cpp
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+
+1766493446 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\tuile.cpp
+	<iostream>
+	"Image.h"
+	"Tuile.h"
+
+1766494588 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\objet.cpp
+	<iostream>
+	"Objet.h"
+	"Dictionnaire.h"
+	"Tuile.h"
+	<string>
+
+1766571289 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\main.cpp
+	<vector>
+	"Moteur.h"
+	"../include/Image.h"
+	"../include/Personnage.h"
+	"../include/Avatar.h"
+	"../include/Ennemi.h"
+	"../include/Dictionnaire.h"
+	"../include/Tuile.h"
+	"../include/Objet.h"
+	"../include/Niveau.h"
+
+1766529028 c:\users\husse\onedrive\bureau\s102-s4&5\include\avatar.h
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+	<vector>
+	"Niveau.h"
+	"Moteur.h"
+
+1766482623 c:\users\husse\onedrive\bureau\s102-s4&5\include\dictionnaire.h
+	<iostream>
+	<vector>
+	<string>
+	"Tuile.h"
+
+1766493457 c:\users\husse\onedrive\bureau\s102-s4&5\include\tuile.h
+	<iostream>
+	<vector>
+	<string>
+	"Image.h"
+
+1766493788 c:\users\husse\onedrive\bureau\s102-s4&5\include\objet.h
+	<iostream>
+	<string>
+	"Tuile.h"
+	"Image.h"
+	"Dictionnaire.h"
+
+1766497106 c:\users\husse\onedrive\bureau\s102-s4&5\include\niveau.h
+	<iostream>
+	<vector>
+	<string>
+	"Objet.h"
+	"Image.h"
+
+1766497099 source:c:\users\husse\onedrive\bureau\s102-s4&5\src\niveau.cpp
+	<iostream>
+	"Niveau.h"
+	<vector>
+	<fstream>
+
+1766570864 source:c:\users\husse\desktop\s102-s4&5\src\avatar.cpp
+	<iostream>
+	"Image.h"
+	"Avatar.h"
+	"Personnage.h"
+	"../include/Ennemi.h"
+
+1766529740 c:\users\husse\desktop\s102-s4&5\include\ennemi.h
+	<iostream>
+	"Image.h"
+	<vector>
+	"Personnage.h"
+	"Niveau.h"
+
+1765784184 c:\users\husse\desktop\s102-s4&5\include\image.h
+	<memory>
+	"Moteur.h"
+
+1765784184 c:\users\husse\desktop\s102-s4&5\include\moteur.h
+	<iostream>
+	<SDL.h>
+
+1766529720 c:\users\husse\desktop\s102-s4&5\include\personnage.h
+	<iostream>
+	"Image.h"
+	<vector>
+	"Niveau.h"
+
+1766497108 c:\users\husse\desktop\s102-s4&5\include\niveau.h
+	<iostream>
+	<vector>
+	<string>
+	"Objet.h"
+	"Image.h"
+
+1766493790 c:\users\husse\desktop\s102-s4&5\include\objet.h
+	<iostream>
+	<string>
+	"Tuile.h"
+	"Image.h"
+	"Dictionnaire.h"
+
+1766493458 c:\users\husse\desktop\s102-s4&5\include\tuile.h
+	<iostream>
+	<vector>
+	<string>
+	"Image.h"
+
+1766482624 c:\users\husse\desktop\s102-s4&5\include\dictionnaire.h
+	<iostream>
+	<vector>
+	<string>
+	"Tuile.h"
+
+1766486800 source:c:\users\husse\desktop\s102-s4&5\src\dictionnaire.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+	"Dictionnaire.h"
+	"Tuile.h"
+
+1766570762 source:c:\users\husse\desktop\s102-s4&5\src\ennemi.cpp
+	<random>
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+
+1765784186 source:c:\users\husse\desktop\s102-s4&5\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1766602398 source:c:\users\husse\desktop\s102-s4&5\src\main.cpp
+	<vector>
+	"Moteur.h"
+	"../include/Image.h"
+	"../include/Personnage.h"
+	"../include/Avatar.h"
+	"../include/Ennemi.h"
+	"../include/Dictionnaire.h"
+	"../include/Tuile.h"
+	"../include/Objet.h"
+	"../include/Niveau.h"
+
+1766529030 c:\users\husse\desktop\s102-s4&5\include\avatar.h
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+	"Ennemi.h"
+	<vector>
+	"Niveau.h"
+	"Moteur.h"
+
+1765784186 source:c:\users\husse\desktop\s102-s4&5\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1766572092 source:c:\users\husse\desktop\s102-s4&5\src\niveau.cpp
+	<iostream>
+	"Niveau.h"
+	<vector>
+	<fstream>
+
+1766494590 source:c:\users\husse\desktop\s102-s4&5\src\objet.cpp
+	<iostream>
+	"Objet.h"
+	"Dictionnaire.h"
+	"Tuile.h"
+	<string>
+
+1766602506 source:c:\users\husse\desktop\s102-s4&5\src\personnage.cpp
+	<iostream>
+	"Image.h"
+	"Personnage.h"
+
+1766493448 source:c:\users\husse\desktop\s102-s4&5\src\tuile.cpp
+	<iostream>
+	"Image.h"
+	"Tuile.h"
+
